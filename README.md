@@ -27,8 +27,3 @@ I have successfully completed **Task 1, Task 2, and Task 4**, covering Web Scrap
 
 ---
 
-## How to Run the Projects
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/RithikDinesh/CodeAlpha_Data_Analytics_Tasks.git
